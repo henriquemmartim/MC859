@@ -1,0 +1,75 @@
+{
+ "metodo": "exato",
+ "status": "timelimit",
+ "tempo_montagem": 4.3,
+ "tempo_total": 899.58,
+ "nos": 1,
+ "dual_bound": 43.06666666666668,
+ "dual_bound_raiz": 43.06666666666668,
+ "trajetoria": [],
+ "t_presolve": 10.351,
+ "eventos": [
+  {
+   "t": 10.379,
+   "evento": "limitante",
+   "lb": 9.0,
+   "ub": null,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 0
+  },
+  {
+   "t": 18.451,
+   "evento": "primeiro_lp",
+   "lb": 9.0,
+   "ub": null,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 2
+  },
+  {
+   "t": 18.451,
+   "evento": "limitante",
+   "lb": 43.06666666666667,
+   "ub": null,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 2
+  },
+  {
+   "t": 487.725,
+   "evento": "amostra",
+   "lb": 43.06666666666668,
+   "ub": null,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 27
+  },
+  {
+   "t": 899.58,
+   "evento": "fim",
+   "status": "timelimit",
+   "lb": 43.06666666666668,
+   "ub": null,
+   "nos": 1,
+   "abertos": 1,
+   "lps": 31
+  }
+ ],
+ "objetivo": null,
+ "otimo_provado": false,
+ "t_prova": null,
+ "instancia": "real_n300",
+ "info": {
+  "n": 300,
+  "K": 74,
+  "arestas": 20462,
+  "densidade_real": 0.456,
+  "L_medio": 38.92,
+  "C": 60,
+  "peso_total": 2195,
+  "lb_trivial": 37,
+  "variaveis": 11751,
+  "restr_conflito": 440667
+ }
+}

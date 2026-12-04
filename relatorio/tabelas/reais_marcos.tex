@@ -1,0 +1,47 @@
+\begin{tabular}{llrrrrrrl}
+\toprule
+ & & \multicolumn{2}{c}{1ª solução} & \multicolumn{2}{c}{melhor solução} & \multicolumn{2}{c}{1º limitante útil} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Instância & Método & valor & $t$ (s) & valor & $t$ (s) & LB & $t$ (s) & resultado \\
+\midrule
+\texttt{n050} & exato & 20 & 0.1 & 18 & 2.8 & 13 & 0.1 & ótimo em 3.5 s \\
+ & híbrido & 19 & 0.0 & 18 & 0.7 & 13 & 23 & ótimo em 25 s \\
+ & set cov. & 19 & 0.0 & 18 & 0.2 & 18 & 0.2 & ótimo em 0.2 s \\
+\addlinespace
+\texttt{n100} & exato & 33 & 0.3 & 28 & 70 & 16 & 0.5 & LB 19, gap 32\% \\
+ & híbrido & 28 & 0.0 & 28 & 0.0 & 16 & 61 & LB 25, gap 11\% \\
+ & set cov. & 28 & 0.0 & 28 & 0.0 & 28 & 1.3 & ótimo em 1.3 s \\
+\addlinespace
+\texttt{n150} & exato & 39 & 141 & 32 & 190 & 24 & 1.2 & LB 24, gap 25\% \\
+ & híbrido & 34 & 0.0 & 32 & 59 & 24 & 62 & LB 24, gap 25\% \\
+ & set cov. & 34 & 0.0 & 32 & 29 & 32 & 23 & ótimo em 29 s \\
+\addlinespace
+\texttt{n300} & exato & -- & -- & -- & -- & 44 & 18 & sem solução, LB 44 \\
+ & híbrido & 63 & 0.0 & 63 & 0.0 & 44 & 77 & LB 44, gap 30\% \\
+ & set cov. & 63 & 0.0 & 61 & 49 & 60 & 49 & LB 60, gap 2\% \\
+\addlinespace
+\texttt{n400} & exato & -- & -- & -- & -- & 58 & 43 & sem solução, LB 58 \\
+ & híbrido & 70 & 0.0 & 69 & 30 & 58 & 104 & LB 58, gap 16\% \\
+ & set cov. & 70 & 0.0 & 68 & 731 & -- & -- & sem LB (geração interrompida) \\
+\addlinespace
+\texttt{organico} & exato & 29 & 0.5 & 23 & 34 & 23 & 0.9 & ótimo em 34 s \\
+ & híbrido & 23 & 0.0 & 23 & 0.0 & 23 & 61 & ótimo em 61 s \\
+ & set cov. & 23 & 0.0 & 23 & 0.0 & 23 & 36 & ótimo em 36 s \\
+\addlinespace
+\texttt{inorganico} & exato & 52 & 7.5 & 45 & 175 & 31 & 8.0 & LB 31, gap 31\% \\
+ & híbrido & 46 & 0.0 & 45 & 49 & 31 & 69 & LB 32, gap 29\% \\
+ & set cov. & 46 & 0.0 & 45 & 13 & 43 & 13 & LB 43, gap 4\% \\
+\addlinespace
+\texttt{cautela} & exato & 72 & 3.4 & 72 & 3.4 & 26 & 5.5 & LB 28, gap 61\% \\
+ & híbrido & 64 & 0.0 & 64 & 0.0 & 26 & 68 & LB 28, gap 56\% \\
+ & set cov. & 64 & 0.0 & 62 & 10 & 62 & 10 & ótimo em 10 s \\
+\addlinespace
+\texttt{cap\_justa} & exato & 54 & 1.1 & 46 & 292 & 41 & 2.3 & LB 41, gap 11\% \\
+ & híbrido & 47 & 0.0 & 44 & 336 & 41 & 63 & LB 41, gap 7\% \\
+ & set cov. & 47 & 0.0 & 43 & 82 & 43 & 71 & ótimo em 82 s \\
+\addlinespace
+\texttt{cap\_folga} & exato & 41 & 0.8 & 32 & 81 & 16 & 0.9 & LB 28, gap 12\% \\
+ & híbrido & 33 & 0.0 & 31 & 48 & 16 & 62 & LB 29, gap 6\% \\
+ & set cov. & 33 & 0.0 & 31 & 3.5 & 31 & 3.4 & ótimo em 3.5 s \\
+\bottomrule
+\end{tabular}

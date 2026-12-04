@@ -1,0 +1,837 @@
+{
+ "metodo": "exato",
+ "status": "timelimit",
+ "tempo_montagem": 0.6,
+ "tempo_total": 899.9,
+ "nos": 980,
+ "dual_bound": 40.50000000000001,
+ "dual_bound_raiz": 40.50000000000001,
+ "trajetoria": [
+  [
+   1.111,
+   54
+  ],
+  [
+   43.031,
+   53
+  ],
+  [
+   138.962,
+   49
+  ],
+  [
+   225.615,
+   47
+  ],
+  [
+   292.442,
+   46
+  ]
+ ],
+ "t_presolve": 0.979,
+ "eventos": [
+  {
+   "t": 0.985,
+   "evento": "limitante",
+   "lb": 4.0,
+   "ub": null,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 0
+  },
+  {
+   "t": 1.111,
+   "evento": "solucao",
+   "lb": 4.0,
+   "ub": 54,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 0
+  },
+  {
+   "t": 2.327,
+   "evento": "primeiro_lp",
+   "lb": 4.0,
+   "ub": 54,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 1
+  },
+  {
+   "t": 2.327,
+   "evento": "limitante",
+   "lb": 40.5,
+   "ub": 54,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 1
+  },
+  {
+   "t": 37.654,
+   "evento": "amostra",
+   "lb": 40.5,
+   "ub": 54,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 12
+  },
+  {
+   "t": 43.031,
+   "evento": "solucao",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 19
+  },
+  {
+   "t": 49.537,
+   "evento": "fim_raiz",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 1,
+   "abertos": 2,
+   "lps": 23
+  },
+  {
+   "t": 60.086,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 18,
+   "abertos": 9,
+   "lps": 42
+  },
+  {
+   "t": 74.087,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 30,
+   "abertos": 17,
+   "lps": 67
+  },
+  {
+   "t": 85.085,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 36,
+   "abertos": 19,
+   "lps": 76
+  },
+  {
+   "t": 98.226,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 42,
+   "abertos": 25,
+   "lps": 82
+  },
+  {
+   "t": 108.279,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 48,
+   "abertos": 29,
+   "lps": 91
+  },
+  {
+   "t": 118.578,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 56,
+   "abertos": 35,
+   "lps": 99
+  },
+  {
+   "t": 129.555,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 53,
+   "nos": 65,
+   "abertos": 44,
+   "lps": 112
+  },
+  {
+   "t": 138.962,
+   "evento": "solucao",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 75,
+   "abertos": 54,
+   "lps": 131
+  },
+  {
+   "t": 149.068,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 82,
+   "abertos": 55,
+   "lps": 139
+  },
+  {
+   "t": 159.457,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 95,
+   "abertos": 66,
+   "lps": 162
+  },
+  {
+   "t": 172.475,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 103,
+   "abertos": 74,
+   "lps": 473
+  },
+  {
+   "t": 183.071,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 122,
+   "abertos": 89,
+   "lps": 515
+  },
+  {
+   "t": 193.74,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 151,
+   "abertos": 106,
+   "lps": 547
+  },
+  {
+   "t": 204.112,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 156,
+   "abertos": 111,
+   "lps": 566
+  },
+  {
+   "t": 214.257,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 162,
+   "abertos": 111,
+   "lps": 583
+  },
+  {
+   "t": 224.62,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 49,
+   "nos": 167,
+   "abertos": 116,
+   "lps": 603
+  },
+  {
+   "t": 225.615,
+   "evento": "solucao",
+   "lb": 40.50000000000001,
+   "ub": 47,
+   "nos": 167,
+   "abertos": 118,
+   "lps": 609
+  },
+  {
+   "t": 237.173,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 47,
+   "nos": 172,
+   "abertos": 119,
+   "lps": 620
+  },
+  {
+   "t": 247.581,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 47,
+   "nos": 181,
+   "abertos": 128,
+   "lps": 678
+  },
+  {
+   "t": 258.58,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 47,
+   "nos": 187,
+   "abertos": 134,
+   "lps": 698
+  },
+  {
+   "t": 270.326,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 47,
+   "nos": 190,
+   "abertos": 137,
+   "lps": 711
+  },
+  {
+   "t": 281.894,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 47,
+   "nos": 199,
+   "abertos": 142,
+   "lps": 726
+  },
+  {
+   "t": 292.442,
+   "evento": "solucao",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 211,
+   "abertos": 152,
+   "lps": 754
+  },
+  {
+   "t": 303.99,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 218,
+   "abertos": 155,
+   "lps": 774
+  },
+  {
+   "t": 314.132,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 230,
+   "abertos": 161,
+   "lps": 794
+  },
+  {
+   "t": 326.67,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 239,
+   "abertos": 166,
+   "lps": 842
+  },
+  {
+   "t": 337.138,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 242,
+   "abertos": 169,
+   "lps": 1392
+  },
+  {
+   "t": 348.148,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 250,
+   "abertos": 179,
+   "lps": 1406
+  },
+  {
+   "t": 358.171,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 269,
+   "abertos": 188,
+   "lps": 1431
+  },
+  {
+   "t": 368.604,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 292,
+   "abertos": 195,
+   "lps": 1450
+  },
+  {
+   "t": 380.06,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 308,
+   "abertos": 199,
+   "lps": 1472
+  },
+  {
+   "t": 390.566,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 310,
+   "abertos": 199,
+   "lps": 1485
+  },
+  {
+   "t": 402.926,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 315,
+   "abertos": 204,
+   "lps": 1502
+  },
+  {
+   "t": 416.134,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 319,
+   "abertos": 206,
+   "lps": 1515
+  },
+  {
+   "t": 426.163,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 327,
+   "abertos": 210,
+   "lps": 1529
+  },
+  {
+   "t": 436.595,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 331,
+   "abertos": 214,
+   "lps": 1541
+  },
+  {
+   "t": 446.794,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 336,
+   "abertos": 217,
+   "lps": 1555
+  },
+  {
+   "t": 461.137,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 346,
+   "abertos": 223,
+   "lps": 1610
+  },
+  {
+   "t": 471.325,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 357,
+   "abertos": 232,
+   "lps": 1655
+  },
+  {
+   "t": 483.61,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 360,
+   "abertos": 235,
+   "lps": 1667
+  },
+  {
+   "t": 493.716,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 383,
+   "abertos": 246,
+   "lps": 1692
+  },
+  {
+   "t": 507.656,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 399,
+   "abertos": 256,
+   "lps": 1709
+  },
+  {
+   "t": 518.958,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 407,
+   "abertos": 266,
+   "lps": 1719
+  },
+  {
+   "t": 529.027,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 435,
+   "abertos": 276,
+   "lps": 1783
+  },
+  {
+   "t": 541.222,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 456,
+   "abertos": 281,
+   "lps": 1843
+  },
+  {
+   "t": 552.016,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 479,
+   "abertos": 293,
+   "lps": 1869
+  },
+  {
+   "t": 562.176,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 500,
+   "abertos": 306,
+   "lps": 1893
+  },
+  {
+   "t": 572.234,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 523,
+   "abertos": 325,
+   "lps": 1920
+  },
+  {
+   "t": 583.157,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 545,
+   "abertos": 337,
+   "lps": 1949
+  },
+  {
+   "t": 595.026,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 563,
+   "abertos": 353,
+   "lps": 1974
+  },
+  {
+   "t": 605.182,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 589,
+   "abertos": 369,
+   "lps": 2008
+  },
+  {
+   "t": 616.363,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 604,
+   "abertos": 380,
+   "lps": 2028
+  },
+  {
+   "t": 626.582,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 622,
+   "abertos": 394,
+   "lps": 2048
+  },
+  {
+   "t": 636.633,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 630,
+   "abertos": 402,
+   "lps": 2067
+  },
+  {
+   "t": 647.721,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 640,
+   "abertos": 414,
+   "lps": 2107
+  },
+  {
+   "t": 658.813,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 656,
+   "abertos": 430,
+   "lps": 2125
+  },
+  {
+   "t": 668.961,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 671,
+   "abertos": 443,
+   "lps": 2146
+  },
+  {
+   "t": 679.772,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 686,
+   "abertos": 454,
+   "lps": 2169
+  },
+  {
+   "t": 690.037,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 707,
+   "abertos": 475,
+   "lps": 2226
+  },
+  {
+   "t": 700.247,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 726,
+   "abertos": 488,
+   "lps": 2249
+  },
+  {
+   "t": 711.591,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 734,
+   "abertos": 498,
+   "lps": 2262
+  },
+  {
+   "t": 721.833,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 744,
+   "abertos": 506,
+   "lps": 2284
+  },
+  {
+   "t": 731.839,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 752,
+   "abertos": 510,
+   "lps": 2295
+  },
+  {
+   "t": 741.889,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 760,
+   "abertos": 518,
+   "lps": 2313
+  },
+  {
+   "t": 751.959,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 769,
+   "abertos": 525,
+   "lps": 2325
+  },
+  {
+   "t": 762.499,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 782,
+   "abertos": 536,
+   "lps": 2342
+  },
+  {
+   "t": 772.569,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 798,
+   "abertos": 548,
+   "lps": 2358
+  },
+  {
+   "t": 783.178,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 813,
+   "abertos": 555,
+   "lps": 2374
+  },
+  {
+   "t": 793.202,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 831,
+   "abertos": 565,
+   "lps": 2399
+  },
+  {
+   "t": 803.314,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 845,
+   "abertos": 577,
+   "lps": 2448
+  },
+  {
+   "t": 814.582,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 867,
+   "abertos": 589,
+   "lps": 2476
+  },
+  {
+   "t": 824.679,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 885,
+   "abertos": 601,
+   "lps": 2499
+  },
+  {
+   "t": 834.716,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 898,
+   "abertos": 608,
+   "lps": 2534
+  },
+  {
+   "t": 846.944,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 905,
+   "abertos": 609,
+   "lps": 2548
+  },
+  {
+   "t": 857.134,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 924,
+   "abertos": 620,
+   "lps": 2569
+  },
+  {
+   "t": 867.319,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 941,
+   "abertos": 627,
+   "lps": 2608
+  },
+  {
+   "t": 878.513,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 955,
+   "abertos": 641,
+   "lps": 2628
+  },
+  {
+   "t": 888.982,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 971,
+   "abertos": 651,
+   "lps": 2649
+  },
+  {
+   "t": 899.893,
+   "evento": "amostra",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 980,
+   "abertos": 662,
+   "lps": 2670
+  },
+  {
+   "t": 899.902,
+   "evento": "fim",
+   "status": "timelimit",
+   "lb": 40.50000000000001,
+   "ub": 46,
+   "nos": 980,
+   "abertos": 662,
+   "lps": 2670
+  }
+ ],
+ "objetivo": 46,
+ "erros": [],
+ "t_primeira": 1.111,
+ "t_melhor": 292.442,
+ "otimo_provado": false,
+ "t_prova": null,
+ "instancia": "real_cap_justa",
+ "info": {
+  "n": 150,
+  "K": 60,
+  "arestas": 4870,
+  "densidade_real": 0.436,
+  "L_medio": 32.43,
+  "C": 30,
+  "peso_total": 1133,
+  "lb_trivial": 38,
+  "variaveis": 4924,
+  "restr_conflito": 75853
+ }
+}

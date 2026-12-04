@@ -1,0 +1,172 @@
+{
+ "metodo": "exato",
+ "status": "optimal",
+ "tempo_montagem": 0.03,
+ "tempo_total": 3.46,
+ "nos": 90,
+ "dual_bound": 18.0,
+ "dual_bound_raiz": 17.000000000000018,
+ "trajetoria": [
+  [
+   0.062,
+   20
+  ],
+  [
+   1.835,
+   19
+  ],
+  [
+   2.841,
+   18
+  ]
+ ],
+ "t_presolve": 0.057,
+ "eventos": [
+  {
+   "t": 0.057,
+   "evento": "limitante",
+   "lb": 3.0,
+   "ub": null,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 0
+  },
+  {
+   "t": 0.062,
+   "evento": "solucao",
+   "lb": 3.0,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 0
+  },
+  {
+   "t": 0.086,
+   "evento": "primeiro_lp",
+   "lb": 3.0,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 1
+  },
+  {
+   "t": 0.086,
+   "evento": "limitante",
+   "lb": 12.783333333333333,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 1
+  },
+  {
+   "t": 1.337,
+   "evento": "limitante",
+   "lb": 13.033333333333333,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 10
+  },
+  {
+   "t": 1.462,
+   "evento": "limitante",
+   "lb": 13.074074074074074,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 11
+  },
+  {
+   "t": 1.519,
+   "evento": "limitante",
+   "lb": 13.166666666666666,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 12
+  },
+  {
+   "t": 1.556,
+   "evento": "limitante",
+   "lb": 14.771929824561404,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 13
+  },
+  {
+   "t": 1.58,
+   "evento": "limitante",
+   "lb": 17.000000000000004,
+   "ub": 20,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 14
+  },
+  {
+   "t": 1.835,
+   "evento": "solucao",
+   "lb": 17.000000000000018,
+   "ub": 19,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 34
+  },
+  {
+   "t": 2.583,
+   "evento": "fim_raiz",
+   "lb": 17.000000000000018,
+   "ub": 19,
+   "nos": 1,
+   "abertos": 2,
+   "lps": 50
+  },
+  {
+   "t": 2.841,
+   "evento": "solucao",
+   "lb": 17.000000000000018,
+   "ub": 18,
+   "nos": 21,
+   "abertos": 14,
+   "lps": 75
+  },
+  {
+   "t": 3.457,
+   "evento": "limitante",
+   "lb": 18.0,
+   "ub": 18,
+   "nos": 90,
+   "abertos": 0,
+   "lps": 210
+  },
+  {
+   "t": 3.458,
+   "evento": "fim",
+   "status": "optimal",
+   "lb": 18.0,
+   "ub": 18,
+   "nos": 90,
+   "abertos": 0,
+   "lps": 210
+  }
+ ],
+ "objetivo": 18,
+ "erros": [],
+ "t_primeira": 0.062,
+ "t_melhor": 2.841,
+ "otimo_provado": true,
+ "t_prova": 3.46,
+ "instancia": "real_n050",
+ "info": {
+  "n": 50,
+  "K": 26,
+  "arestas": 600,
+  "densidade_real": 0.49,
+  "L_medio": 11.1,
+  "C": 60,
+  "peso_total": 484,
+  "lb_trivial": 9,
+  "variaveis": 581,
+  "restr_conflito": 2804
+ }
+}

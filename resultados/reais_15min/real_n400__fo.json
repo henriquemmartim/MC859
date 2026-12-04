@@ -1,0 +1,791 @@
+{
+ "metodo": "fo_restricao",
+ "seed": 0,
+ "eventos": [
+  {
+   "t": 0.012,
+   "evento": "solucao_inicial",
+   "origem": "guloso (best-fit na ordem de restri\u00e7\u00e3o)",
+   "ub": 70
+  },
+  {
+   "t": 14.621,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 14.613,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 29.642,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 15.01,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 45.791,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 16.16,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 57.01,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 11.219,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 71.598,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 14.589,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 72.895,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 100,
+   "duracao": 1.296,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 87.654,
+   "evento": "janela",
+   "passada": 2,
+   "tamanho": 120,
+   "duracao": 14.755,
+   "antes": 70,
+   "ub": 70
+  },
+  {
+   "t": 102.661,
+   "evento": "janela",
+   "passada": 2,
+   "tamanho": 120,
+   "duracao": 15.01,
+   "antes": 70,
+   "ub": 69
+  },
+  {
+   "t": 118.821,
+   "evento": "janela",
+   "passada": 2,
+   "tamanho": 120,
+   "duracao": 16.164,
+   "antes": 69,
+   "ub": 69
+  },
+  {
+   "t": 133.646,
+   "evento": "janela",
+   "passada": 2,
+   "tamanho": 120,
+   "duracao": 14.825,
+   "antes": 69,
+   "ub": 69
+  },
+  {
+   "t": 148.611,
+   "evento": "janela",
+   "passada": 2,
+   "tamanho": 120,
+   "duracao": 14.967,
+   "antes": 69,
+   "ub": 68
+  },
+  {
+   "t": 149.912,
+   "evento": "janela",
+   "passada": 2,
+   "tamanho": 100,
+   "duracao": 1.299,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 164.613,
+   "evento": "janela",
+   "passada": 3,
+   "tamanho": 120,
+   "duracao": 14.686,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 179.65,
+   "evento": "janela",
+   "passada": 3,
+   "tamanho": 120,
+   "duracao": 15.051,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 195.828,
+   "evento": "janela",
+   "passada": 3,
+   "tamanho": 120,
+   "duracao": 16.171,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 198.778,
+   "evento": "janela",
+   "passada": 3,
+   "tamanho": 120,
+   "duracao": 2.958,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 202.908,
+   "evento": "janela",
+   "passada": 3,
+   "tamanho": 120,
+   "duracao": 4.117,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 202.99,
+   "evento": "janela",
+   "passada": 3,
+   "tamanho": 100,
+   "duracao": 0.097,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 202.99,
+   "evento": "janela_ampliada",
+   "tamanho": 180,
+   "ub": 68
+  },
+  {
+   "t": 218.678,
+   "evento": "janela",
+   "passada": 4,
+   "tamanho": 180,
+   "duracao": 15.687,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 236.226,
+   "evento": "janela",
+   "passada": 4,
+   "tamanho": 180,
+   "duracao": 17.55,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 237.901,
+   "evento": "janela",
+   "passada": 4,
+   "tamanho": 160,
+   "duracao": 1.674,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 237.901,
+   "evento": "janela_ampliada",
+   "tamanho": 270,
+   "ub": 68
+  },
+  {
+   "t": 256.034,
+   "evento": "janela",
+   "passada": 5,
+   "tamanho": 270,
+   "duracao": 18.123,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 270.617,
+   "evento": "janela",
+   "passada": 5,
+   "tamanho": 190,
+   "duracao": 14.593,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 270.617,
+   "evento": "janela_ampliada",
+   "tamanho": 400,
+   "ub": 68
+  },
+  {
+   "t": 293.577,
+   "evento": "janela",
+   "passada": 6,
+   "tamanho": 400,
+   "duracao": 22.948,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 293.577,
+   "evento": "reinicio",
+   "ub": 68,
+   "sem_melhoria": 0
+  },
+  {
+   "t": 308.602,
+   "evento": "janela",
+   "passada": 7,
+   "tamanho": 120,
+   "duracao": 15.039,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 323.627,
+   "evento": "janela",
+   "passada": 7,
+   "tamanho": 120,
+   "duracao": 15.011,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 333.945,
+   "evento": "janela",
+   "passada": 7,
+   "tamanho": 120,
+   "duracao": 10.333,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 337.511,
+   "evento": "janela",
+   "passada": 7,
+   "tamanho": 120,
+   "duracao": 3.566,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 338.523,
+   "evento": "janela",
+   "passada": 7,
+   "tamanho": 120,
+   "duracao": 1.011,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 339.766,
+   "evento": "janela",
+   "passada": 7,
+   "tamanho": 100,
+   "duracao": 1.245,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 339.766,
+   "evento": "janela_ampliada",
+   "tamanho": 180,
+   "ub": 68
+  },
+  {
+   "t": 354.657,
+   "evento": "janela",
+   "passada": 8,
+   "tamanho": 180,
+   "duracao": 14.892,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 369.771,
+   "evento": "janela",
+   "passada": 8,
+   "tamanho": 180,
+   "duracao": 15.115,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 384.718,
+   "evento": "janela",
+   "passada": 8,
+   "tamanho": 160,
+   "duracao": 14.947,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 384.719,
+   "evento": "janela_ampliada",
+   "tamanho": 270,
+   "ub": 68
+  },
+  {
+   "t": 400.743,
+   "evento": "janela",
+   "passada": 9,
+   "tamanho": 270,
+   "duracao": 16.026,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 415.825,
+   "evento": "janela",
+   "passada": 9,
+   "tamanho": 190,
+   "duracao": 15.082,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 415.825,
+   "evento": "janela_ampliada",
+   "tamanho": 400,
+   "ub": 68
+  },
+  {
+   "t": 440.456,
+   "evento": "janela",
+   "passada": 10,
+   "tamanho": 400,
+   "duracao": 24.631,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 440.456,
+   "evento": "reinicio",
+   "ub": 68,
+   "sem_melhoria": 1
+  },
+  {
+   "t": 455.628,
+   "evento": "janela",
+   "passada": 11,
+   "tamanho": 120,
+   "duracao": 15.171,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 470.617,
+   "evento": "janela",
+   "passada": 11,
+   "tamanho": 120,
+   "duracao": 14.987,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 471.088,
+   "evento": "janela",
+   "passada": 11,
+   "tamanho": 120,
+   "duracao": 0.462,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 477.165,
+   "evento": "janela",
+   "passada": 11,
+   "tamanho": 120,
+   "duracao": 6.089,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 485.434,
+   "evento": "janela",
+   "passada": 11,
+   "tamanho": 120,
+   "duracao": 8.258,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 486.032,
+   "evento": "janela",
+   "passada": 11,
+   "tamanho": 100,
+   "duracao": 0.608,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 500.64,
+   "evento": "janela",
+   "passada": 12,
+   "tamanho": 120,
+   "duracao": 14.609,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 515.723,
+   "evento": "janela",
+   "passada": 12,
+   "tamanho": 120,
+   "duracao": 15.082,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 516.195,
+   "evento": "janela",
+   "passada": 12,
+   "tamanho": 120,
+   "duracao": 0.47,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 521.813,
+   "evento": "janela",
+   "passada": 12,
+   "tamanho": 120,
+   "duracao": 5.612,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 528.502,
+   "evento": "janela",
+   "passada": 12,
+   "tamanho": 120,
+   "duracao": 6.7,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 528.969,
+   "evento": "janela",
+   "passada": 12,
+   "tamanho": 100,
+   "duracao": 0.467,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 543.623,
+   "evento": "janela",
+   "passada": 13,
+   "tamanho": 120,
+   "duracao": 14.647,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 558.721,
+   "evento": "janela",
+   "passada": 13,
+   "tamanho": 120,
+   "duracao": 15.105,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 559.242,
+   "evento": "janela",
+   "passada": 13,
+   "tamanho": 120,
+   "duracao": 0.521,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 565.931,
+   "evento": "janela",
+   "passada": 13,
+   "tamanho": 120,
+   "duracao": 6.689,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 573.487,
+   "evento": "janela",
+   "passada": 13,
+   "tamanho": 120,
+   "duracao": 7.557,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 574.06,
+   "evento": "janela",
+   "passada": 13,
+   "tamanho": 100,
+   "duracao": 0.568,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 574.06,
+   "evento": "janela_ampliada",
+   "tamanho": 180,
+   "ub": 68
+  },
+  {
+   "t": 588.702,
+   "evento": "janela",
+   "passada": 14,
+   "tamanho": 180,
+   "duracao": 14.644,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 603.761,
+   "evento": "janela",
+   "passada": 14,
+   "tamanho": 180,
+   "duracao": 15.058,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 618.709,
+   "evento": "janela",
+   "passada": 14,
+   "tamanho": 160,
+   "duracao": 14.951,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 618.709,
+   "evento": "janela_ampliada",
+   "tamanho": 270,
+   "ub": 68
+  },
+  {
+   "t": 634.814,
+   "evento": "janela",
+   "passada": 15,
+   "tamanho": 270,
+   "duracao": 16.104,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 650.793,
+   "evento": "janela",
+   "passada": 15,
+   "tamanho": 190,
+   "duracao": 15.971,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 650.794,
+   "evento": "janela_ampliada",
+   "tamanho": 400,
+   "ub": 68
+  },
+  {
+   "t": 674.921,
+   "evento": "janela",
+   "passada": 16,
+   "tamanho": 400,
+   "duracao": 24.132,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 674.921,
+   "evento": "reinicio",
+   "ub": 68,
+   "sem_melhoria": 2
+  },
+  {
+   "t": 689.616,
+   "evento": "janela",
+   "passada": 17,
+   "tamanho": 120,
+   "duracao": 14.703,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 704.668,
+   "evento": "janela",
+   "passada": 17,
+   "tamanho": 120,
+   "duracao": 15.05,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 710.167,
+   "evento": "janela",
+   "passada": 17,
+   "tamanho": 120,
+   "duracao": 5.486,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 712.944,
+   "evento": "janela",
+   "passada": 17,
+   "tamanho": 120,
+   "duracao": 2.778,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 714.278,
+   "evento": "janela",
+   "passada": 17,
+   "tamanho": 120,
+   "duracao": 1.346,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 714.789,
+   "evento": "janela",
+   "passada": 17,
+   "tamanho": 100,
+   "duracao": 0.512,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 714.789,
+   "evento": "janela_ampliada",
+   "tamanho": 180,
+   "ub": 68
+  },
+  {
+   "t": 729.663,
+   "evento": "janela",
+   "passada": 18,
+   "tamanho": 180,
+   "duracao": 14.871,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 744.78,
+   "evento": "janela",
+   "passada": 18,
+   "tamanho": 180,
+   "duracao": 15.122,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 747.281,
+   "evento": "janela",
+   "passada": 18,
+   "tamanho": 160,
+   "duracao": 2.501,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 747.281,
+   "evento": "janela_ampliada",
+   "tamanho": 270,
+   "ub": 68
+  },
+  {
+   "t": 762.853,
+   "evento": "janela",
+   "passada": 19,
+   "tamanho": 270,
+   "duracao": 15.557,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 778.759,
+   "evento": "janela",
+   "passada": 19,
+   "tamanho": 190,
+   "duracao": 15.917,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 778.759,
+   "evento": "janela_ampliada",
+   "tamanho": 400,
+   "ub": 68
+  },
+  {
+   "t": 802.864,
+   "evento": "janela",
+   "passada": 20,
+   "tamanho": 400,
+   "duracao": 24.108,
+   "antes": 68,
+   "ub": 68
+  },
+  {
+   "t": 802.864,
+   "evento": "fim",
+   "motivo": "reinicios_sem_melhoria",
+   "ub": 68
+  }
+ ],
+ "janela": 120,
+ "sobreposicao": 60,
+ "objetivo": 68,
+ "erros": [],
+ "tempo_total": 802.91,
+ "t_primeira": 0.015,
+ "t_melhor": 148.624,
+ "trajetoria": [
+  [
+   0.015,
+   70
+  ],
+  [
+   102.669,
+   69
+  ],
+  [
+   148.624,
+   68
+  ]
+ ],
+ "otimo_provado": false,
+ "instancia": "real_n400",
+ "info": {
+  "n": 400,
+  "K": 84,
+  "arestas": 32669,
+  "densidade_real": 0.409,
+  "L_medio": 42.88,
+  "C": 60,
+  "peso_total": 3024,
+  "lb_trivial": 51,
+  "variaveis": 17236,
+  "restr_conflito": 728142
+ }
+}

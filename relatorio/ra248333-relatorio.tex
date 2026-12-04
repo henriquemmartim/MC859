@@ -1,0 +1,220 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,amssymb,graphicx,booktabs,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{placeins}  % \FloatBarrier: figura e tabela antes das conclusões
+\graphicspath{{figuras/}}
+
+\title{\textbf{MC859 -- Projeto em Teoria da Computação}\\Relatório Final}
+\author{Henrique Marques de Martim -- RA 248333}
+\date{04 de dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Repositório público do projeto (GitHub):}
+\url{https://github.com/henriquemmartim/MC859}
+
+\section{Problema e motivação}
+
+O armazenamento de produtos químicos exige separar substâncias
+incompatíveis, tanto no transporte quanto nos armazéns em que ficam prontas
+para uso, para evitar acidentes. Na forma clássica, esse problema é uma
+aplicação direta da coloração de vértices~\cite{aquino2024}: os químicos são os
+vértices, os pares incompatíveis são as arestas e os locais de armazenamento
+(contêineres) são as cores. Considerar só os conflitos, porém, não reflete a
+realidade. Por isso, este projeto acrescenta duas restrições: cada contêiner
+tem uma \emph{capacidade} de peso, o que leva ao \emph{bin packing} com
+conflitos~\cite{muritiba2010}; e cada químico só pode ir para certos
+\emph{tipos} de contêiner, o que leva à coloração em
+lista~\cite{erdos1979,srivastava2023}.
+
+Formalmente, seja $G=(V,E)$ o grafo de incompatibilidades. Cada químico
+$i\in V$ tem peso $w_i$ e uma lista $L(i)\subseteq K$ de contêineres
+permitidos, e todo contêiner tem capacidade $C$. O objetivo é alocar cada
+químico a um contêiner da sua lista, sem pôr dois químicos incompatíveis no
+mesmo contêiner e sem exceder a capacidade, usando o menor número possível
+de contêineres.
+
+Para o bin packing com conflitos, Muritiba et al.~\cite{muritiba2010}
+propõem limitantes, heurísticas e um método exato baseado numa formulação de
+\emph{set covering} resolvida por \emph{branch-and-price}. Para a coloração
+em lista, Srivastava et al.~\cite{srivastava2023} observam que não havia
+heurísticas para grafos gerais com mais de 150 vértices. A combinação das
+três restrições torna o problema difícil para solvers genéricos, por isso surgiu a ideia de utilizar uma matheurística.
+
+\section{Abordagem implementada}
+
+\paragraph{Formulação de atribuição.} Com $x_{ik}=1$ se o químico $i$ vai
+para o contêiner $k$ e $y_k=1$ se o contêiner $k$ é usado:
+\begin{align}
+  \min\ & \textstyle\sum_{k\in K} y_k \nonumber\\
+  \text{s.a.}\ & \textstyle\sum_{k\in L(i)} x_{ik} = 1 && \forall i\in V \label{eq:aloc}\\
+  & x_{ik}+x_{jk}\le 1 && \forall (i,j)\in E,\ k\in L(i)\cap L(j) \label{eq:conf}\\
+  & \textstyle\sum_{i:\,k\in L(i)} w_i x_{ik}\le C\,y_k && \forall k\in K
+    \label{eq:cap}\\
+  & x_{ik},\,y_k\in\{0,1\}. \nonumber
+\end{align}
+Esse modelo é resolvido diretamente pelo solver SCIP (método
+\emph{exato}) e é também a base dos subproblemas do Fix-and-Optimize.
+
+\paragraph{Fix-and-Optimize (F\&O).} Para tentar obter boas soluções
+rapidamente mesmo nas instâncias grandes, usamos a matheurística
+Fix-and-Optimize. Ela parte de uma solução gulosa e, a
+cada passo, deixa livre um subconjunto de químicos (a \emph{janela}),
+fixando todos os demais; o subproblema resultante, é resolvido pelo SCIP com
+limite de 15\,s e partindo da solução atual, de modo que nunca piora. Um
+termo de desempate de peso pequeno empurra os químicos para contêineres mais
+cheios, o que ajuda a esvaziar e fechar contêineres. Quando uma passada não
+melhora a solução, a janela cresce $1{,}5\times$; quando já cobre todos os
+químicos, o método recomeça com outra ordem de desempate e para após 3
+reinícios seguidos sem melhoria.
+
+A decisão de projeto mais importante foi \emph{como montar as janelas}.
+Inspirada na coloração em lista~\cite{erdos1979}, a versão
+\emph{original} ordena os químicos pelo tamanho da lista (os mais restritos
+primeiro) e usa fatias consecutivas dessa ordem como janelas deslizantes.
+Nos testes iniciais, essa versão travava: um contêiner só pode ser fechado
+se todos os seus químicos estiverem livres ao mesmo tempo, e químicos de um
+mesmo contêiner costumam ter listas de tamanhos diferentes e cair em janelas
+diferentes. A versão \emph{mista} mantém a ordem por restrição, mas cada
+químico restrito leva para a janela o \emph{contêiner inteiro} em que está,
+incluindo os químicos flexíveis que o dividem com ele. Assim, cada janela
+contém contêineres completos, que podem ser esvaziados.
+
+\paragraph{Híbrido.} O F\&O misto roda por até 60\,s, e sua solução é
+dada ao SCIP como solução inicial,
+que usa o tempo restante para melhorar a solução e o limitante inferior.
+
+\paragraph{Set covering.} Seguindo a ideia de Muritiba et
+al.~\cite{muritiba2010}, a segunda formulação decide quais \emph{grupos}
+de químicos ocupam um mesmo contêiner. Contêineres que aparecem exatamente
+nas mesmas listas formam um \emph{tipo} $t$, com $m_t$ unidades. Um grupo
+$S$ é válido para $t$ se todos os seus químicos aceitam $t$, se não há
+conflito dentro de $S$ e se $\sum_{i\in S}w_i\le C$. Com $\lambda_{S,t}=1$
+se o grupo $S$ ocupa um contêiner do tipo $t$:
+\begin{equation}
+  \min \sum_{t}\sum_{S}\lambda_{S,t}\quad\text{s.a.}\quad
+  \sum_{t}\sum_{S\ni i}\lambda_{S,t}\ge 1\ \ \forall i\in V,\qquad
+  \sum_{S}\lambda_{S,t}\le m_t\ \ \forall t,\qquad
+  \lambda_{S,t}\in\{0,1\}.
+\end{equation}
+Listas, conflitos e capacidade já estão garantidos na definição dos grupos,
+de modo que a relaxação linear é muito mais forte que a do modelo de
+atribuição, em que um químico pode ser dividido entre vários contêineres.
+Como o número de grupos cresce exponencialmente (com 50 químicos, já há
+cerca de 1,1 milhão de combinações válidas de grupo e contêiner), eles são
+criados por \emph{geração de colunas}: o SCIP resolve a
+relaxação linear com os grupos já criados, e os valores duais definem, para
+cada tipo, uma mochila com conflitos (também resolvida pelo SCIP) que
+encontra novos grupos vantajosos. Quando nenhum grupo novo melhora a
+relaxação, seu valor arredondado para cima é um limitante inferior. Por fim,
+o SCIP resolve o modelo binário só com os grupos criados. Diferentemente
+de~\cite{muritiba2010}, as colunas são geradas apenas na raiz
+(\emph{price-and-branch}): a solução é provadamente ótima quando atinge o
+limitante, mas não há garantia nos demais casos.
+
+\section{Experimentos computacionais}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{final_convergencia}
+    \caption{Melhor solução de cada método ao longo do tempo (escala log),
+    em três instâncias. A linha pontilhada é o maior limitante inferior
+    entre os obtidos pelo exato, pelo híbrido e pelo set covering (nas três
+    instâncias, o do set covering; o F\&O não fornece limitante), e o
+    marcador indica o fim de cada execução. Em \texttt{n300}, o
+    exato não encontrou solução; em \texttt{cautela}, terminou com 72
+    contêineres, contra 62 do set covering.}
+    \label{fig:conv}
+\end{figure}
+
+\paragraph{Instâncias.} Os químicos e os conflitos vêm do banco do CAMEO
+Chemicals~\cite{cameo}, que classifica cada químico em grupos reativos e
+indica a compatibilidade entre cada par de grupos. Dois químicos conflitam
+se algum par dos seus grupos for incompatível. Como o CAMEO não traz listas,
+pesos nem capacidades, essas partes são hipóteses de modelagem: cada
+químico exige proteções conforme seus perigos (inflamável, explosivo,
+reativo com água ou ar, corrosivo, radioativo), há 8 tipos de contêiner com
+proteções diferentes, os químicos pesam de 1 a 20\,kg e a capacidade é
+$C=60$\,kg. Foram criadas 10 instâncias, que variam o número de químicos
+(\texttt{n050} a \texttt{n400}, com densidade de conflitos entre 0,40 e
+0,49), a família química (só orgânicos ou só inorgânicos), o critério de
+conflito (\texttt{cautela}, que também conta os pares marcados como
+``cautela'') e a capacidade (\texttt{cap\_justa}, com 30\,kg, e
+\texttt{cap\_folga}, com 120\,kg). As instâncias com variações têm 150
+químicos.
+
+\paragraph{Configuração.} Os métodos foram implementados em Python 3.12 com
+PySCIPOpt 6.3.0 (SCIP 10.0.2, parâmetros padrão) e executados num Intel Core
+i3-1115G4 (2 núcleos) com 19,7\,GB de RAM, uma execução por vez e limite de
+15 minutos por execução. Foram comparados cinco métodos: exato, F\&O
+original, F\&O misto, híbrido e set covering. No F\&O, a janela inicial tem
+$\min(120, n/2)$ químicos, com sobreposição de metade da janela. Os
+critérios de avaliação são o número de contêineres da melhor solução, a
+prova de otimalidade, o limitante inferior e o instante em que cada solução
+foi encontrada.
+
+\paragraph{Resultados.} A Tabela~\ref{tab:res} resume os resultados finais.
+O set covering encontrou a melhor solução nas 10 instâncias e provou a
+otimalidade em 7, todas em no máximo 82\,s. O exato provou a otimalidade só
+em \texttt{n050} e \texttt{organico} e não encontrou nenhuma solução em
+\texttt{n300} e \texttt{n400}: nesses casos, o SCIP não saiu do nó raiz, e
+o gerador de cortes de Gomory consumiu de 719 a 744 dos 900\,s. As duas
+versões do F\&O chegaram à melhor solução em 7 instâncias cada, sem garantia
+de otimalidade. Entre elas não houve vencedora clara (cada uma foi melhor em
+2 instâncias), mas a versão original parou por falta de melhoria em todas as
+instâncias, enquanto a mista continuou encontrando melhorias até o limite em
+6 delas. O híbrido adiantou as boas soluções em relação ao exato, mas o SCIP
+só melhorou a solução recebida do F\&O em \texttt{cap\_justa}; o F\&O misto
+sozinho foi igual ou melhor que o híbrido nas 10 instâncias.
+
+\begin{table}[ht]
+\centering\small
+\caption{Número de contêineres da melhor solução em 15\,min. Negrito: melhor
+solução da instância; $^*$: ótimo provado pelo método; --: nenhuma solução;
+LB: maior limitante inferior entre os obtidos pelo exato, pelo híbrido e pelo
+set covering; gap $=$ (melhor $-$ LB)/melhor.}
+\label{tab:res}
+\input{tabelas/reais_principal.tex}
+\end{table}
+
+A diferença entre as formulações aparece nos limitantes: o do set covering
+foi de 60 em \texttt{n300} e 62 em \texttt{cautela}, contra 44 e 28 obtidos
+pelo SCIP no modelo de atribuição. A Figura~\ref{fig:conv} mostra a
+evolução das soluções em três instâncias. Ficaram em aberto \texttt{n300}
+(61 contra limitante 60), \texttt{inorganico} (45 contra 43) e
+\texttt{n400} (68 contra 58; nesta, a geração de colunas não terminou
+dentro do tempo e não deu limitante).
+
+\FloatBarrier
+
+\section{Conclusões e direções futuras}
+
+Nas 10 instâncias com conflitos reais do CAMEO, a formulação de set
+covering foi a melhor abordagem: encontrou a melhor solução em todas e
+provou a otimalidade em 7, em menos de um minuto e meio, enquanto o solver
+aplicado à formulação de atribuição provou só 2 e não encontrou solução nas
+duas maiores instâncias. O F\&O encontrou boas soluções rapidamente (a melhor
+conhecida em 7 instâncias), mas sem limitante, e usar sua solução como ponto
+de partida do solver quase não ajudou. A montagem das janelas por contêineres
+inteiros (versão mista) manteve o F\&O melhorando por mais tempo, mas não
+superou a versão original nos resultados finais.
+
+Entre as limitações, a capacidade computacional e o tempo restringiram os
+experimentos: com apenas 2 núcleos, cada bateria completa levava muitas
+horas (a final, com 50 execuções, somou cerca de 7,3\,h de execução), por
+isso foi usado um limite de 15 minutos e uma única execução por método e
+instância. Além disso, a formulação de atribuição tem relaxação linear
+fraca, o que explica boa parte das dificuldades do solver, e as listas, os
+pesos e as capacidades são hipóteses simplificadas, já que só os conflitos
+vêm de dados reais. Como direções futuras, tem-se, usar a formulação de set covering dentro dos
+subproblemas do F\&O e repetir os testes com mais tempo e várias execuções.
+
+\bibliographystyle{plain}
+\bibliography{referencias}
+\end{document}

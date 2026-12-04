@@ -1,0 +1,13 @@
+codigo,descricao
+C,Reaction products may be corrosive
+E,Reaction products may be explosive or sensitive to shock or friction
+F,Reaction products may be flammable
+G,Reaction liberates gaseous products and may cause pressurization
+NR,No known hazardous reaction
+R1,Exothermic reaction at ambient temperatures (releases heat)
+R2,Reaction products may be unstable above ambient temperatures
+R3,"Reaction may be particularly intense, violent, or explosive"
+R4,Polymerization reaction may become intense and may cause pressurization
+T,Reaction products may be toxic
+UR,May be hazardous but unknown
+X,Possible exposure to radiation

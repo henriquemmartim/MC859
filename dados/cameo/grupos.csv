@@ -1,0 +1,69 @@
+id,nome
+1,"Acids, Strong Non-oxidizing"
+2,"Acids, Strong Oxidizing"
+3,"Acids, Carboxylic"
+4,Alcohols and Polyols
+5,Aldehydes
+6,Amides and Imides
+7,"Amines, Phosphines, and Pyridines"
+8,"Azo, Diazo, Azido, Hydrazine, and Azide Compounds"
+9,Carbamates
+10,"Bases, Strong"
+11,"Cyanides, Inorganic"
+12,Thiocarbamate Esters and Salts/Dithiocarbamate Esters and Salts
+13,"Esters, Sulfate Esters, Phosphate Esters, Thiophosphate Esters, and Borate Esters"
+14,Ethers
+16,"Hydrocarbons, Aromatic"
+17,Halogenated Organic Compounds
+18,Isocyanates and Isothiocyanates
+19,Ketones
+20,"Sulfides, Organic"
+21,"Metals, Alkali, Very Active"
+22,"Metals, Elemental and Powder, Active"
+23,"Metals, Less Reactive"
+25,Diazonium Salts
+26,Nitriles
+27,"Nitro, Nitroso, Nitrate, and Nitrite Compounds, Organic"
+28,"Hydrocarbons, Aliphatic Unsaturated"
+29,"Hydrocarbons, Aliphatic Saturated"
+30,"Peroxides, Organic"
+31,Phenols and Cresols
+32,"Sulfonates, Phosphonates, and Thiophosphonates, Organic"
+33,"Sulfides, Inorganic"
+34,Epoxides
+35,"Metal Hydrides, Metal Alkyls, Metal Aryls, and Silanes"
+37,Anhydrides
+38,"Salts, Acidic"
+39,"Salts, Basic"
+40,"Acyl Halides, Sulfonyl Halides, and Chloroformates"
+42,Organometallics
+44,"Oxidizing Agents, Strong"
+45,"Reducing Agents, Strong"
+46,Non-Redox-Active Inorganic Compounds
+47,Fluorinated Organic Compounds
+48,"Fluoride Salts, Soluble"
+49,"Oxidizing Agents, Weak"
+50,"Reducing Agents, Weak"
+51,"Nitrides, Phosphides, Carbides, and Silicides"
+55,Chlorosilanes
+58,Siloxanes
+59,Halogenating Agents
+60,"Acids, Weak"
+61,"Bases, Weak"
+62,Carbonate Salts
+63,"Alkynes, with Acetylenic Hydrogen"
+64,"Alkynes, with No Acetylenic Hydrogen"
+65,Conjugated Dienes
+66,Aryl Halides
+68,"Amines, Aromatic"
+69,"Nitrate and Nitrite Compounds, Inorganic"
+70,"Acetals, Ketals, Hemiacetals, and Hemiketals"
+71,Acrylates and Acrylic Acids
+72,Phenolic Salts
+73,Quaternary Ammonium and Phosphonium Salts
+74,Sulfite and Thiosulfate Salts
+75,Oximes
+76,Polymerizable Compounds
+98,Not Chemically Reactive
+99,Insufficient Information for Classification
+100,Water and Aqueous Solutions

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# arquivos auxiliares do LaTeX
+relatorio/*.aux
+relatorio/*.log
+relatorio/*.out
+relatorio/*.bbl
+relatorio/*.blg
+relatorio/*.toc
+relatorio/*.synctex.gz

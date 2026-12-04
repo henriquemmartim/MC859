@@ -1,0 +1,158 @@
+{
+ "metodo": "hibrido",
+ "status": "timelimit",
+ "tempo_montagem": 3.6,
+ "tempo_total": 899.82,
+ "nos": 1,
+ "dual_bound": 43.06666666666667,
+ "dual_bound_raiz": 43.06666666666667,
+ "trajetoria": [
+  [
+   0.0,
+   63
+  ]
+ ],
+ "t_presolve": 69.051,
+ "eventos": [
+  {
+   "fase": 1,
+   "t": 0.007,
+   "evento": "solucao_inicial",
+   "origem": "guloso (best-fit na ordem de restri\u00e7\u00e3o)",
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 14.423,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 14.416,
+   "antes": 63,
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 29.412,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 15.001,
+   "antes": 63,
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 44.415,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 14.993,
+   "antes": 63,
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 59.45,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 15.045,
+   "antes": 63,
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 60.41,
+   "evento": "janela",
+   "passada": 1,
+   "tamanho": 120,
+   "duracao": 0.952,
+   "antes": 63,
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 60.41,
+   "evento": "janela_ampliada",
+   "tamanho": 180,
+   "ub": 63
+  },
+  {
+   "fase": 1,
+   "t": 60.41,
+   "evento": "fim",
+   "motivo": "tempo",
+   "ub": 63
+  },
+  {
+   "fase": 2,
+   "t": 60.411,
+   "evento": "inicio_scip"
+  },
+  {
+   "fase": 2,
+   "t": 69.077,
+   "evento": "limitante",
+   "lb": 9.0,
+   "ub": 63,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 0
+  },
+  {
+   "fase": 2,
+   "t": 76.877,
+   "evento": "primeiro_lp",
+   "lb": 9.0,
+   "ub": 63,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 2
+  },
+  {
+   "fase": 2,
+   "t": 76.877,
+   "evento": "limitante",
+   "lb": 43.06666666666667,
+   "ub": 63,
+   "nos": 1,
+   "abertos": 0,
+   "lps": 2
+  },
+  {
+   "fase": 2,
+   "t": 899.825,
+   "evento": "fim",
+   "status": "timelimit",
+   "lb": 43.06666666666667,
+   "ub": 63,
+   "nos": 1,
+   "abertos": 1,
+   "lps": 9
+  }
+ ],
+ "objetivo": 63,
+ "erros": [],
+ "t_primeira": 0.0,
+ "t_melhor": 0.0,
+ "otimo_provado": false,
+ "t_prova": null,
+ "inicio_aceito": true,
+ "tempo_fase1": 60.41,
+ "tempo_scip": 839.41,
+ "objetivo_inicio": 63,
+ "instancia": "real_n300",
+ "info": {
+  "n": 300,
+  "K": 74,
+  "arestas": 20462,
+  "densidade_real": 0.456,
+  "L_medio": 38.92,
+  "C": 60,
+  "peso_total": 2195,
+  "lb_trivial": 37,
+  "variaveis": 11751,
+  "restr_conflito": 440667
+ }
+}
