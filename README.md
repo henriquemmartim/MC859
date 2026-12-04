@@ -57,7 +57,7 @@ python graficos.py
 
 Esse script lê só `resultados/reais_15min/`. As figuras vão para
 `relatorio/figuras/reais_*` e para
-`relatorio/figuras/final_convergencia.*`), as tabelas para `relatorio/tabelas/reais_*` e a
+`relatorio/figuras/final_convergencia.*`, as tabelas para `relatorio/tabelas/reais_*` e a
 linha do tempo de cada teste, em texto, para
 `resultados/reais_15min/linha_do_tempo.md`.
 
